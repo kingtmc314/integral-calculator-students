@@ -3,6 +3,7 @@
 中英雙語 React + TypeScript 積分計算器，提供精確 LaTeX 答案、逐步推導動畫，以及真正不同且經精確驗證的解法比較。積分運算在瀏覽器內完成。
 
 - 程式碼：<https://github.com/kingtmc314/integral-calculator-students>
+- Vercel 正式網站：<https://integral-calculator-students.vercel.app/>
 - 原有 GitHub Pages：<https://kingtmc314.github.io/integral-calculator-students/>
 
 ## 功能與範圍
