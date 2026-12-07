@@ -8,11 +8,8 @@ build/
 *.dist
 
 # Environment variables
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+.env*
+!.env.example
 
 # IDE and editor files
 .vscode/
@@ -109,6 +106,11 @@ temp/
 # Webdev artifacts (checkpoint zips, migrations, etc.)
 .webdev/
 
-# Manus version file (auto-generated, not part of source)
-client/public/__manus__/version.json
+# Local deployment metadata and runtime caches
+.vercel/
+.vite/
+.manus-logs/
+
+# Manus development artifacts (not part of the static website)
+client/public/__manus__/
 .project-config.json
